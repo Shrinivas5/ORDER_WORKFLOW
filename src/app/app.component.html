@@ -1,0 +1,55 @@
+<div class="container">
+  <div class="header">
+    <h1>Total Due: <span style="color:var(--primary); font-weight:700">AED {{ totalDue() | number:'1.2-2' }}</span></h1>
+    <div class="toolbar">
+      <button class="badge">Sort</button>
+      <button class="badge">Filter</button>
+      <input placeholder="Search orders..." [value]="query()" (input)="query.set(($any($event.target)).value)">
+    </div>
+  </div>
+
+  <div class="board">
+    <ng-container *ngFor="let status of statuses">
+      <div class="column" [style.opacity]="dragFrom() ? (status === nextTarget() ? 1 : 0.35) : 1">
+        <h2>{{status}}</h2>
+        <div class="column-box">
+        <div class="list" cdkDropList [cdkDropListData]="columnItems()[status]" (cdkDropListDropped)="drop($event, status)" [cdkDropListSortingDisabled]="true" [cdkDropListEnterPredicate]="allowEnter(status)">
+          <div class="card" *ngFor="let item of columnItems()[status]" cdkDrag [cdkDragData]="item" (cdkDragStarted)="onDragStarted(item.status)" (cdkDragEnded)="onDragEnded()">
+            <div class="topline">
+              <strong style="margin-right:auto">{{item.title}}</strong>
+              <span class="badge red" *ngIf="item.amountDue > 0">PAYMENT DUE</span>
+              <div class="chip-row">
+                <span class="chip"><span class="dot"></span> Repair Order</span>
+                <span class="chip"><span class="dot"></span> Invoice</span>
+                <span class="chip green"><span class="dot"></span> Whatsapp</span>
+              </div>
+            </div>
+            <div style="font-size:13px;color:#374151">{{item.vehicle}}</div>
+            <div style="font-size:12px;color:var(--muted)">👤 {{item.customer}}</div>
+            <div class="meta">
+              <div>
+                <div style="font-weight:600">INVOICE</div>
+                <div>{{item.invoice}}</div>
+              </div>
+              <div>
+                <div style="font-weight:600">CREATED BY</div>
+                <div>{{item.createdBy}}</div>
+              </div>
+              <div>
+                <div style="font-weight:600">COMPLETION DATE</div>
+                <div>{{item.completionDate | date:'dd MMM yyyy hh:mm a'}}</div>
+              </div>
+            </div>
+            <div class="amount">
+              <div>Total: <strong>AED {{item.total | number:'1.2-2'}}</strong></div>
+              <div class="due" *ngIf="item.amountDue > 0">AED {{item.amountDue | number:'1.0-0'}}</div>
+            </div>
+          </div>
+        </div>
+        </div>
+      </div>
+    </ng-container>
+  </div>
+</div>
+
+

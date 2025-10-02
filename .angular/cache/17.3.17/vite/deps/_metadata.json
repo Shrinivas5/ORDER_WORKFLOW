@@ -1,0 +1,58 @@
+{
+  "hash": "ef60bde5",
+  "configHash": "4a5b77f2",
+  "lockfileHash": "aeffe23e",
+  "browserHash": "d139f2e6",
+  "optimized": {
+    "@angular/cdk/drag-drop": {
+      "src": "../../../../../node_modules/@angular/cdk/fesm2022/drag-drop.mjs",
+      "file": "@angular_cdk_drag-drop.js",
+      "fileHash": "22a4cb69",
+      "needsInterop": false
+    },
+    "@angular/common": {
+      "src": "../../../../../node_modules/@angular/common/fesm2022/common.mjs",
+      "file": "@angular_common.js",
+      "fileHash": "c3430cf3",
+      "needsInterop": false
+    },
+    "@angular/core": {
+      "src": "../../../../../node_modules/@angular/core/fesm2022/core.mjs",
+      "file": "@angular_core.js",
+      "fileHash": "79e89a49",
+      "needsInterop": false
+    },
+    "@angular/platform-browser": {
+      "src": "../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
+      "file": "@angular_platform-browser.js",
+      "fileHash": "de027e5f",
+      "needsInterop": false
+    },
+    "@angular/platform-browser/animations": {
+      "src": "../../../../../node_modules/@angular/platform-browser/fesm2022/animations.mjs",
+      "file": "@angular_platform-browser_animations.js",
+      "fileHash": "86b688f0",
+      "needsInterop": false
+    },
+    "@angular/common/http": {
+      "src": "../../../../../node_modules/@angular/common/fesm2022/http.mjs",
+      "file": "@angular_common_http.js",
+      "fileHash": "e095bd31",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-7XMW7GA7": {
+      "file": "chunk-7XMW7GA7.js"
+    },
+    "chunk-7H6SZ2QR": {
+      "file": "chunk-7H6SZ2QR.js"
+    },
+    "chunk-OI7YX3IL": {
+      "file": "chunk-OI7YX3IL.js"
+    },
+    "chunk-4B3BFNPS": {
+      "file": "chunk-4B3BFNPS.js"
+    }
+  }
+}
