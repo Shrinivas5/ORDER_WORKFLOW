@@ -2,6 +2,9 @@
 
 One‑page Order Workflow screen with Trello‑like columns and rightward drag.
 
+## Live Demo
+🚀 **[View Live App](https://order-workflow-app.web.app)**
+
 ## What’s implemented
 - Four status columns: `Open → WIP → Ready → Payment Due`.
 - Drag and drop restricted to adjacent rightward moves (Open→WIP→Ready→Payment Due). Left/same/skip moves blocked.
